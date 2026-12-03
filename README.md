@@ -29,3 +29,13 @@ LD_LIBRARY_PATH=/tmp/chromelibs/usr/lib/x86_64-linux-gnu \
 FONTCONFIG_FILE=/tmp/fontenv/fonts.conf \
 npx remotion render CookingVideo out/video.mp4 --codec h264 --crf 18
 ```
+
+## Video 3D (dengan motion)
+
+`CookingVideo3D` — scene dapur 3D (CSS 3D / perspektif) dengan gerakan nyata:
+kamera orbit, sendok pengaduk berputar, uap naik, tutup panci terangkat, 8 caption.
+Render: `dist/video3d.mp4` — 24 detik, 1920x1080, 30 fps, H.264.
+
+```bash
+npx remotion render CookingVideo3D out/video3d.mp4 --codec h264 --crf 18
+```
